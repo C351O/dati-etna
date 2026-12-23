@@ -171,7 +171,7 @@
   "generatoIl": "2026-12-23T20:09:43Z"
  },
  "webcam": {
-  "generatoIl": "2026-12-23T21:57:11Z",
+  "generatoIl": "2026-12-23T22:02:27Z",
   "stato": {
    "ingv": {
     "ok": true
@@ -179,14 +179,6 @@
    "webetneo": {
     "ok": true,
     "video": "4h-hmkH_tvQ"
-   },
-   "sapienza": {
-    "ok": true,
-    "video": "r8RPRnYjBn0"
-   },
-   "provenzana": {
-    "ok": true,
-    "video": "yRtQgF9KrCk"
    }
   }
  }
