@@ -189,5 +189,31 @@
   "url": "https://www.protezionecivilesicilia.it/tinymce/js/tinymce/source/AVVISO%20ETNAS%20F0%2012%20ottobre%202026%20%20PREALLARME.pdf",
   "verificato": "2026-12-23",
   "generatoIl": "2026-12-23T22:25:13Z"
+ },
+ "storia": {
+  "data": "2026-12-23",
+  "generatoIl": "2026-12-23T00:00:00Z",
+  "testi": {
+   "it": [
+    "Consigli",
+    "Regalare l'Etna",
+    "Se ti manca un'idea all'ultimo minuto: una bottiglia di Etna DOC, un vasetto di miele, i pistacchi di Bronte, un oggetto in pietra lavica o in ceramica. Oppure un'escursione guidata, da fare in primavera. È un regalo che occupa poco posto sotto l'albero e molto nei ricordi."
+   ],
+   "en": [
+    "Tips",
+    "Giving Etna as a gift",
+    "If you are short of a last-minute idea: a bottle of Etna DOC, a jar of honey, Bronte pistachios, an object in lava stone or ceramic. Or a guided hike, to enjoy in spring. It is a gift that takes up little room under the tree and a lot in the memory."
+   ],
+   "de": [
+    "Tipps",
+    "Den Ätna verschenken",
+    "Wer noch eine Idee in letzter Minute sucht: eine Flasche Etna DOC, ein Glas Honig, Pistazien aus Bronte, etwas aus Lavastein oder Keramik. Oder eine geführte Wanderung für den Frühling. Ein Geschenk, das unter dem Baum wenig Platz braucht und in der Erinnerung viel."
+   ],
+   "es": [
+    "Consejos",
+    "Regalar el Etna",
+    "Si te falta una idea de última hora: una botella de Etna DOC, un tarro de miel, pistachos de Bronte, un objeto de piedra de lava o de cerámica. O una excursión con guía, para disfrutar en primavera. Es un regalo que ocupa poco sitio bajo el árbol y mucho en la memoria."
+   ]
+  }
  }
 }
