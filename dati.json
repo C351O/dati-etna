@@ -1,0 +1,145 @@
+{
+ "versione": 1,
+ "notizia": {
+  "origine": "automatico",
+  "generatoIl": "2026-12-23T18:45:08Z",
+  "titolo": "Comunicato INGV-OE sull’attività dell’Etna",
+  "fonte": {
+   "nome": "INGV – Osservatorio Etneo",
+   "titolo": "Comunicato sull’attività dell’Etna",
+   "emessoIl": "2026-10-12T01:58:52Z",
+   "url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoETNA20261012015852.pdf"
+  },
+  "sezioni": [
+   {
+    "titolo": "Testo del comunicato (estratto)",
+    "testo": "Data: 2026/10/12 04:03 (02:03 UTC) COMUNICATO ETNA L'Istituto Nazionale di Geofisica e Vulcanologia, Osservatorio Etneo, comunica che, dalle telecamere di sorveglianza si osserva un forte degassamento a carico del cratere di NE. Dal punto di vista sismico dalle ore 00:20 UTC si osserva un incremento del tremore vulcanico che attualmente è al limite superiore della fascia dei valori medi. Le localizzazioni del tremore sono collocate poco ad est del cratere Voragine ad una quota di 2800 metri s.l.m.. L'attività infrasonica è molto bassa. La rete GNSS non mostra significative variazioni. Le stazioni clinometriche poste nel settore nordorientale dell'edificio vulcanico etneo mostrano l'inizio di una fase caratterizzata da modeste oscillazioni ad alta frequenza in entrambe le componenti a partire dalle 0:42 GMT. Ulteriori aggiornamenti verranno tempestivamente comunicati. N.B."
+   }
+  ],
+  "comunicati": [
+   {
+    "emessoIl": "2026-10-12T01:58:52Z",
+    "url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoETNA20261012015852.pdf"
+   },
+   {
+    "emessoIl": "2026-07-08T08:49:50Z",
+    "url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoETNA20260708084950.pdf"
+   },
+   {
+    "emessoIl": "2026-07-07T21:20:13Z",
+    "url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoETNA20260707212013.pdf"
+   },
+   {
+    "emessoIl": "2026-07-07T13:59:14Z",
+    "url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoETNA20260707135914.pdf"
+   },
+   {
+    "emessoIl": "2026-07-05T07:29:16Z",
+    "url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoETNA20260705072916.pdf"
+   },
+   {
+    "emessoIl": "2026-07-02T10:51:41Z",
+    "url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoETNA20260702105141.pdf"
+   },
+   {
+    "emessoIl": "2026-06-29T18:35:55Z",
+    "url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoETNA20260629183555.pdf"
+   },
+   {
+    "emessoIl": "2026-06-29T18:16:30Z",
+    "url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoETNA20260629181630.pdf"
+   },
+   {
+    "emessoIl": "2026-06-27T17:54:52Z",
+    "url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoETNA20260627175452.pdf"
+   },
+   {
+    "emessoIl": "2026-06-27T17:09:43Z",
+    "url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoETNA20260627170943.pdf"
+   }
+  ]
+ },
+ "terremoti": {
+  "stato": "ok",
+  "generatoIl": "2026-12-23T18:16:27Z",
+  "giorni": 30,
+  "fonte": {
+   "nome": "INGV (servizio FDSN eventi), licenza CC BY 4.0",
+   "url": "https://terremoti.ingv.it/"
+  },
+  "totale": 7,
+  "ultimi7giorni": 3,
+  "maxMag": 2.4,
+  "maxMagData": "2026-12-17T22:49:37Z",
+  "classi": [
+   {
+    "classe": "< 1,0",
+    "n": 0
+   },
+   {
+    "classe": "1,0 – 1,9",
+    "n": 4
+   },
+   {
+    "classe": "2,0 – 2,9",
+    "n": 3
+   },
+   {
+    "classe": "3,0 – 3,9",
+    "n": 0
+   },
+   {
+    "classe": "4,0 o più",
+    "n": 0
+   }
+  ],
+  "recenti": [
+   {
+    "t": "2026-12-17T22:49:37Z",
+    "lat": 37.735,
+    "lon": 14.889,
+    "prof": 18.8,
+    "magTipo": "ML",
+    "mag": 2.4,
+    "luogo": "8 km SE Bronte (CT)"
+   },
+   {
+    "t": "2026-12-14T10:31:03Z",
+    "lat": 37.61,
+    "lon": 14.872,
+    "prof": 4.8,
+    "magTipo": "ML",
+    "mag": 2.1,
+    "luogo": "2 km SW Santa Maria di Licodia (CT)"
+   },
+   {
+    "t": "2026-12-06T02:51:14Z",
+    "lat": 37.761,
+    "lon": 15.019,
+    "prof": 0.4,
+    "magTipo": "ML",
+    "mag": 2.1,
+    "luogo": "10 km W Milo (CT)"
+   }
+  ],
+  "ultimo": {
+   "t": "2026-12-21T17:57:17Z",
+   "lat": 37.745,
+   "lon": 15.147,
+   "prof": 7.4,
+   "magTipo": "ML",
+   "mag": 1.4,
+   "luogo": "Sant'Alfio (CT)"
+  }
+ },
+ "anomalieCalore": {
+  "generatoIl": "2026-12-23T18:54:42Z",
+  "giorni": 5,
+  "fonte": {
+   "nome": "NASA FIRMS, VIIRS S-NPP (dati preliminari in quasi tempo reale)",
+   "url": "https://firms.modaps.eosdis.nasa.gov/map/"
+  },
+  "stato": "ok",
+  "rilevazioni": []
+ }
+}
