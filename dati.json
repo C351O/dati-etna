@@ -181,5 +181,13 @@
     "video": "4h-hmkH_tvQ"
    }
   }
+ },
+ "fase": {
+  "stato": "preallarme",
+  "data": "2026-10-12",
+  "numero": 2,
+  "url": "https://www.protezionecivilesicilia.it/tinymce/js/tinymce/source/AVVISO%20ETNAS%20F0%2012%20ottobre%202026%20%20PREALLARME.pdf",
+  "verificato": "2026-12-23",
+  "generatoIl": "2026-12-23T22:25:13Z"
  }
 }
