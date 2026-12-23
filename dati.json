@@ -61,7 +61,7 @@
  },
  "terremoti": {
   "stato": "ok",
-  "generatoIl": "2026-12-23T18:16:27Z",
+  "generatoIl": "2026-12-23T20:09:41Z",
   "giorni": 30,
   "fonte": {
    "nome": "INGV (servizio FDSN eventi), licenza CC BY 4.0",
@@ -69,6 +69,10 @@
   },
   "totale": 7,
   "ultimi7giorni": 3,
+  "ultime24ore": {
+   "n": 0,
+   "max": null
+  },
   "maxMag": 2.4,
   "maxMagData": "2026-12-17T22:49:37Z",
   "classi": [
@@ -141,5 +145,29 @@
   },
   "stato": "ok",
   "rilevazioni": []
+ },
+ "oggi": {
+  "data": "2026-12-23",
+  "meteo": {
+   "tMin": -8,
+   "tMax": -6,
+   "vento": 34,
+   "neve": 0.8,
+   "alba": "07:12",
+   "tramonto": "16:45",
+   "finestra": {
+    "da": "10:00",
+    "a": "16:00",
+    "ore": 6,
+    "livello": 1
+   }
+  },
+  "meteoIl": "2026-12-23T20:09:43Z",
+  "terremoti24": {
+   "n": 0,
+   "max": null
+  },
+  "calore": null,
+  "generatoIl": "2026-12-23T20:09:43Z"
  }
 }
