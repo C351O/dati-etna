@@ -147,14 +147,14 @@
   "rilevazioni": []
  },
  "oggi": {
-  "data": "2026-12-23",
+  "data": "2026-12-24",
   "meteo": {
-   "tMin": -8,
-   "tMax": -6,
-   "vento": 34,
-   "neve": 0.8,
+   "tMin": -7,
+   "tMax": -4,
+   "vento": 32,
+   "neve": 0.0,
    "alba": "07:12",
-   "tramonto": "16:45",
+   "tramonto": "16:46",
    "finestra": {
     "da": "10:00",
     "a": "16:00",
@@ -162,13 +162,13 @@
     "livello": 1
    }
   },
-  "meteoIl": "2026-12-23T20:09:43Z",
+  "meteoIl": "2026-12-23T23:00:10Z",
   "terremoti24": {
    "n": 0,
    "max": null
   },
   "calore": null,
-  "generatoIl": "2026-12-23T20:09:43Z"
+  "generatoIl": "2026-12-23T23:00:10Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
@@ -187,32 +187,32 @@
   "data": "2026-10-12",
   "numero": 2,
   "url": "https://www.protezionecivilesicilia.it/tinymce/js/tinymce/source/AVVISO%20ETNAS%20F0%2012%20ottobre%202026%20%20PREALLARME.pdf",
-  "verificato": "2026-12-23",
-  "generatoIl": "2026-12-23T22:25:13Z"
+  "verificato": "2026-12-24",
+  "generatoIl": "2026-12-23T23:00:15Z"
  },
  "storia": {
-  "data": "2026-12-23",
-  "generatoIl": "2026-12-23T00:00:00Z",
+  "data": "2026-12-24",
+  "generatoIl": "2026-12-24T00:00:00Z",
   "testi": {
    "it": [
-    "Consigli",
-    "Regalare l'Etna",
-    "Se ti manca un'idea all'ultimo minuto: una bottiglia di Etna DOC, un vasetto di miele, i pistacchi di Bronte, un oggetto in pietra lavica o in ceramica. Oppure un'escursione guidata, da fare in primavera. È un regalo che occupa poco posto sotto l'albero e molto nei ricordi."
+    "Accadde oggi",
+    "La vigilia del 2018",
+    "Il 24 dicembre 2018 l'Etna si aprì nella Valle del Bove con una breve eruzione laterale. Due notti dopo arrivò il terremoto. Quella vigilia molti cenarono con un occhio alla tavola e uno alla finestra. Qui è normale: la Muntagna non guarda il calendario, e chi le vive accanto lo sa."
    ],
    "en": [
-    "Tips",
-    "Giving Etna as a gift",
-    "If you are short of a last-minute idea: a bottle of Etna DOC, a jar of honey, Bronte pistachios, an object in lava stone or ceramic. Or a guided hike, to enjoy in spring. It is a gift that takes up little room under the tree and a lot in the memory."
+    "On this day",
+    "Christmas Eve 2018",
+    "On 24 December 2018 Etna opened in the Valle del Bove with a short flank eruption. Two nights later came the earthquake. That Christmas Eve many dined with one eye on the table and one on the window. Here it is normal: the Mountain does not look at the calendar, and those who live beside it know that."
    ],
    "de": [
-    "Tipps",
-    "Den Ätna verschenken",
-    "Wer noch eine Idee in letzter Minute sucht: eine Flasche Etna DOC, ein Glas Honig, Pistazien aus Bronte, etwas aus Lavastein oder Keramik. Oder eine geführte Wanderung für den Frühling. Ein Geschenk, das unter dem Baum wenig Platz braucht und in der Erinnerung viel."
+    "Heute vor Jahren",
+    "Heiligabend 2018",
+    "Am 24. Dezember 2018 öffnete sich der Ätna im Valle del Bove mit einem kurzen Flankenausbruch. Zwei Nächte später kam das Beben. An jenem Heiligabend aßen viele mit einem Auge auf dem Tisch und einem am Fenster. Hier ist das normal: Der Berg schaut nicht auf den Kalender, und wer neben ihm lebt, weiß das."
    ],
    "es": [
-    "Consejos",
-    "Regalar el Etna",
-    "Si te falta una idea de última hora: una botella de Etna DOC, un tarro de miel, pistachos de Bronte, un objeto de piedra de lava o de cerámica. O una excursión con guía, para disfrutar en primavera. Es un regalo que ocupa poco sitio bajo el árbol y mucho en la memoria."
+    "Tal día como hoy",
+    "La Nochebuena de 2018",
+    "El 24 de diciembre de 2018 el Etna se abrió en el Valle del Bove con una breve erupción lateral. Dos noches después llegaría el terremoto. Aquella Nochebuena muchos cenaron con un ojo en la mesa y otro en la ventana. Aquí es normal: la Montaña no mira el calendario, y quien vive a su lado lo sabe."
    ]
   }
  }
