@@ -149,26 +149,21 @@
  "oggi": {
   "data": "2026-12-25",
   "meteo": {
-   "tMin": -9,
+   "tMin": -8,
    "tMax": -4,
-   "vento": 75,
-   "neve": 0.5,
+   "vento": 88,
+   "neve": 1.7,
    "alba": "07:13",
    "tramonto": "16:46",
-   "finestra": {
-    "da": "14:00",
-    "a": "15:00",
-    "ore": 1,
-    "livello": 1
-   }
+   "finestra": null
   },
-  "meteoIl": "2026-12-24T23:00:11Z",
+  "meteoIl": "2026-12-25T02:01:35Z",
   "terremoti24": {
    "n": 0,
    "max": null
   },
   "calore": null,
-  "generatoIl": "2026-12-24T23:00:11Z"
+  "generatoIl": "2026-12-25T02:01:35Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
