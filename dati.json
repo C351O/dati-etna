@@ -147,28 +147,23 @@
   "rilevazioni": []
  },
  "oggi": {
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "meteo": {
-   "tMin": -8,
-   "tMax": -4,
-   "vento": 75,
-   "neve": 4.5,
+   "tMin": -10,
+   "tMax": -6,
+   "vento": 71,
+   "neve": 0.3,
    "alba": "07:13",
-   "tramonto": "16:46",
-   "finestra": {
-    "da": "15:00",
-    "a": "16:00",
-    "ore": 1,
-    "livello": 1
-   }
+   "tramonto": "16:47",
+   "finestra": null
   },
-  "meteoIl": "2026-12-25T20:36:09Z",
+  "meteoIl": "2026-12-25T23:00:11Z",
   "terremoti24": {
    "n": 0,
    "max": null
   },
   "calore": null,
-  "generatoIl": "2026-12-25T20:36:09Z"
+  "generatoIl": "2026-12-25T23:00:11Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
@@ -187,32 +182,32 @@
   "data": "2026-10-12",
   "numero": 2,
   "url": "https://www.protezionecivilesicilia.it/tinymce/js/tinymce/source/AVVISO%20ETNAS%20F0%2012%20ottobre%202026%20%20PREALLARME.pdf",
-  "verificato": "2026-12-25",
-  "generatoIl": "2026-12-24T23:00:17Z"
+  "verificato": "2026-12-26",
+  "generatoIl": "2026-12-25T23:00:18Z"
  },
  "storia": {
-  "data": "2026-12-25",
-  "generatoIl": "2026-12-25T00:00:00Z",
+  "data": "2026-12-26",
+  "generatoIl": "2026-12-26T00:00:00Z",
   "testi": {
    "it": [
-    "Tradizioni",
-    "Buon Natale dall'Etna",
-    "Oggi la montagna può aspettare. Che sia bianca di neve o rossa di fuoco, è lì, come sempre, a fare da sfondo ai pranzi lunghi e alle tombolate. A chi vive ai suoi piedi, a chi è lontano e a chi la sogna soltanto: buon Natale da GP Etna Live."
+    "Accadde oggi",
+    "Il terremoto di Santo Stefano",
+    "Nella notte del 26 dicembre 2018 una scossa di magnitudo 4,9 colpì il versante sud-orientale, lungo la faglia di Fiandaca. I danni si estesero per circa 10 chilometri, da Fleri a Santa Maria la Stella. L'epicentro era molto superficiale. Chi c'era ricorda ancora quella notte."
    ],
    "en": [
-    "Traditions",
-    "Merry Christmas from Etna",
-    "Today the mountain can wait. Whether white with snow or red with fire, it is there, as always, in the background of long lunches and family games. To those who live at its feet, to those far away and to those who only dream of it: Merry Christmas from GP Etna Live."
+    "On this day",
+    "The Boxing Day earthquake",
+    "On the night of 26 December 2018 a magnitude 4.9 shock struck the south-eastern side, along the Fiandaca fault. Damage stretched for about 10 kilometres, from Fleri to Santa Maria la Stella. The epicentre was very shallow. Those who were there still remember that night."
    ],
    "de": [
-    "Bräuche",
-    "Frohe Weihnachten vom Ätna",
-    "Heute darf der Berg warten. Ob weiß vom Schnee oder rot vom Feuer, er ist da, wie immer, im Hintergrund langer Festessen und Familienspiele. Allen, die an seinem Fuß leben, allen, die fern sind, und allen, die nur von ihm träumen: Frohe Weihnachten von GP Etna Live."
+    "Heute vor Jahren",
+    "Das Beben am Stephanstag",
+    "In der Nacht des 26. Dezember 2018 traf ein Beben der Magnitude 4,9 die Südostseite, entlang der Fiandaca-Verwerfung. Die Schäden zogen sich über rund 10 Kilometer, von Fleri bis Santa Maria la Stella. Das Epizentrum lag sehr flach. Wer dabei war, erinnert sich noch heute an jene Nacht."
    ],
    "es": [
-    "Tradiciones",
-    "Feliz Navidad desde el Etna",
-    "Hoy la montaña puede esperar. Blanca de nieve o roja de fuego, está ahí, como siempre, de fondo en las comidas largas y las partidas en familia. A quien vive a sus pies, a quien está lejos y a quien solo sueña con ella: feliz Navidad de parte de GP Etna Live."
+    "Tal día como hoy",
+    "El terremoto de San Esteban",
+    "La noche del 26 de diciembre de 2018 una sacudida de magnitud 4,9 golpeó la vertiente sureste, a lo largo de la falla de Fiandaca. Los daños se extendieron unos 10 kilómetros, de Fleri a Santa Maria la Stella. El epicentro era muy superficial. Quien estaba allí recuerda todavía aquella noche."
    ]
   }
  }
