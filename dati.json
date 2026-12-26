@@ -61,17 +61,17 @@
  },
  "terremoti": {
   "stato": "ok",
-  "generatoIl": "2026-12-25T19:05:27Z",
+  "generatoIl": "2026-12-26T11:32:13Z",
   "giorni": 30,
   "fonte": {
    "nome": "INGV (servizio FDSN eventi), licenza CC BY 4.0",
    "url": "https://terremoti.ingv.it/"
   },
-  "totale": 6,
-  "ultimi7giorni": 2,
+  "totale": 7,
+  "ultimi7giorni": 3,
   "ultime24ore": {
-   "n": 0,
-   "max": null
+   "n": 1,
+   "max": 1.2
   },
   "maxMag": 2.4,
   "maxMagData": "2026-12-17T22:49:37Z",
@@ -82,7 +82,7 @@
    },
    {
     "classe": "1,0 – 1,9",
-    "n": 3
+    "n": 4
    },
    {
     "classe": "2,0 – 2,9",
@@ -127,13 +127,13 @@
    }
   ],
   "ultimo": {
-   "t": "2026-12-21T17:57:17Z",
-   "lat": 37.745,
-   "lon": 15.147,
-   "prof": 7.4,
+   "t": "2026-12-26T10:57:55Z",
+   "lat": 37.9288,
+   "lon": 14.987,
+   "prof": 28.3,
    "magTipo": "ML",
-   "mag": 1.4,
-   "luogo": "Sant'Alfio (CT)"
+   "mag": 1.2,
+   "luogo": "2 km W Roccella Valdemone (ME)"
   }
  },
  "anomalieCalore": {
@@ -157,13 +157,13 @@
    "tramonto": "16:47",
    "finestra": null
   },
-  "meteoIl": "2026-12-26T08:30:53Z",
+  "meteoIl": "2026-12-26T11:32:17Z",
   "terremoti24": {
-   "n": 0,
-   "max": null
+   "n": 1,
+   "max": 1.2
   },
   "calore": null,
-  "generatoIl": "2026-12-26T08:30:53Z"
+  "generatoIl": "2026-12-26T11:32:17Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
