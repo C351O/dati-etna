@@ -147,23 +147,28 @@
   "rilevazioni": []
  },
  "oggi": {
-  "data": "2026-12-26",
+  "data": "2026-12-27",
   "meteo": {
-   "tMin": -9,
-   "tMax": -6,
-   "vento": 73,
-   "neve": 0.3,
+   "tMin": -6,
+   "tMax": 0,
+   "vento": 55,
+   "neve": 0.0,
    "alba": "07:13",
-   "tramonto": "16:47",
-   "finestra": null
+   "tramonto": "16:48",
+   "finestra": {
+    "da": "09:00",
+    "a": "11:00",
+    "ore": 2,
+    "livello": 0
+   }
   },
-  "meteoIl": "2026-12-26T20:36:18Z",
+  "meteoIl": "2026-12-26T23:00:11Z",
   "terremoti24": {
    "n": 2,
    "max": 1.4
   },
   "calore": null,
-  "generatoIl": "2026-12-26T20:36:18Z"
+  "generatoIl": "2026-12-26T23:00:11Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
@@ -182,32 +187,32 @@
   "data": "2026-10-12",
   "numero": 2,
   "url": "https://www.protezionecivilesicilia.it/tinymce/js/tinymce/source/AVVISO%20ETNAS%20F0%2012%20ottobre%202026%20%20PREALLARME.pdf",
-  "verificato": "2026-12-26",
-  "generatoIl": "2026-12-25T23:00:18Z"
+  "verificato": "2026-12-27",
+  "generatoIl": "2026-12-26T23:00:18Z"
  },
  "storia": {
-  "data": "2026-12-26",
-  "generatoIl": "2026-12-26T00:00:00Z",
+  "data": "2026-12-27",
+  "generatoIl": "2026-12-27T00:00:00Z",
   "testi": {
    "it": [
     "Accadde oggi",
-    "Il terremoto di Santo Stefano",
-    "Nella notte del 26 dicembre 2018 una scossa di magnitudo 4,9 colpì il versante sud-orientale, lungo la faglia di Fiandaca. I danni si estesero per circa 10 chilometri, da Fleri a Santa Maria la Stella. L'epicentro era molto superficiale. Chi c'era ricorda ancora quella notte."
+    "Il ritorno del Nord-Est",
+    "Il 27 dicembre 2025 il più vecchio dei crateri sommitali stupì tutti. Al mattino fontane di 100-150 metri, poi, dalle 15:15, un secondo parossismo con getti di 400-500 metri e una colonna oltre i 10 chilometri. Durò circa 45 minuti. Lo stesso giorno si aprì il piccolo cratere da cui sarebbe partita l'estate 2026."
    ],
    "en": [
     "On this day",
-    "The Boxing Day earthquake",
-    "On the night of 26 December 2018 a magnitude 4.9 shock struck the south-eastern side, along the Fiandaca fault. Damage stretched for about 10 kilometres, from Fleri to Santa Maria la Stella. The epicentre was very shallow. Those who were there still remember that night."
+    "The return of the North-East Crater",
+    "On 27 December 2025 the oldest of the summit craters amazed everyone. In the morning fountains of 100-150 metres, then, from 3:15 pm, a second paroxysm with jets of 400-500 metres and a column over 10 kilometres high. It lasted about 45 minutes. The same day saw the opening of the small crater from which summer 2026 would start."
    ],
    "de": [
     "Heute vor Jahren",
-    "Das Beben am Stephanstag",
-    "In der Nacht des 26. Dezember 2018 traf ein Beben der Magnitude 4,9 die Südostseite, entlang der Fiandaca-Verwerfung. Die Schäden zogen sich über rund 10 Kilometer, von Fleri bis Santa Maria la Stella. Das Epizentrum lag sehr flach. Wer dabei war, erinnert sich noch heute an jene Nacht."
+    "Die Rückkehr des Nordostkraters",
+    "Am 27. Dezember 2025 überraschte der älteste Gipfelkrater alle. Am Morgen Fontänen von 100-150 Metern, dann ab 15:15 Uhr ein zweiter Paroxysmus mit 400-500 Meter hohen Strahlen und einer Säule von über 10 Kilometern. Er dauerte etwa 45 Minuten. Am selben Tag öffnete sich der kleine Krater, von dem der Sommer 2026 ausgehen sollte."
    ],
    "es": [
     "Tal día como hoy",
-    "El terremoto de San Esteban",
-    "La noche del 26 de diciembre de 2018 una sacudida de magnitud 4,9 golpeó la vertiente sureste, a lo largo de la falla de Fiandaca. Los daños se extendieron unos 10 kilómetros, de Fleri a Santa Maria la Stella. El epicentro era muy superficial. Quien estaba allí recuerda todavía aquella noche."
+    "El regreso del Cráter Noreste",
+    "El 27 de diciembre de 2025 el más antiguo de los cráteres cimeros asombró a todos. Por la mañana fuentes de 100-150 metros, luego, desde las 15:15, un segundo paroxismo con chorros de 400-500 metros y una columna de más de 10 kilómetros. Duró unos 45 minutos. Ese mismo día se abrió el pequeño cráter del que partiría el verano de 2026."
    ]
   }
  }
