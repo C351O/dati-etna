@@ -61,17 +61,17 @@
  },
  "terremoti": {
   "stato": "ok",
-  "generatoIl": "2026-12-26T11:32:13Z",
+  "generatoIl": "2026-12-26T13:33:12Z",
   "giorni": 30,
   "fonte": {
    "nome": "INGV (servizio FDSN eventi), licenza CC BY 4.0",
    "url": "https://terremoti.ingv.it/"
   },
-  "totale": 7,
-  "ultimi7giorni": 3,
+  "totale": 8,
+  "ultimi7giorni": 4,
   "ultime24ore": {
-   "n": 1,
-   "max": 1.2
+   "n": 2,
+   "max": 1.4
   },
   "maxMag": 2.4,
   "maxMagData": "2026-12-17T22:49:37Z",
@@ -82,7 +82,7 @@
    },
    {
     "classe": "1,0 – 1,9",
-    "n": 4
+    "n": 5
    },
    {
     "classe": "2,0 – 2,9",
@@ -127,13 +127,13 @@
    }
   ],
   "ultimo": {
-   "t": "2026-12-26T10:57:55Z",
-   "lat": 37.9288,
-   "lon": 14.987,
-   "prof": 28.3,
+   "t": "2026-12-26T13:21:40Z",
+   "lat": 37.743,
+   "lon": 14.887,
+   "prof": 6.1,
    "magTipo": "ML",
-   "mag": 1.2,
-   "luogo": "2 km W Roccella Valdemone (ME)"
+   "mag": 1.4,
+   "luogo": "7 km SE Bronte (CT)"
   }
  },
  "anomalieCalore": {
@@ -159,11 +159,11 @@
   },
   "meteoIl": "2026-12-26T11:32:17Z",
   "terremoti24": {
-   "n": 1,
-   "max": 1.2
+   "n": 2,
+   "max": 1.4
   },
   "calore": null,
-  "generatoIl": "2026-12-26T11:32:17Z"
+  "generatoIl": "2026-12-26T13:33:15Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
