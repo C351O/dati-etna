@@ -149,7 +149,7 @@
  "oggi": {
   "data": "2026-12-26",
   "meteo": {
-   "tMin": -10,
+   "tMin": -9,
    "tMax": -6,
    "vento": 73,
    "neve": 0.3,
@@ -157,13 +157,13 @@
    "tramonto": "16:47",
    "finestra": null
   },
-  "meteoIl": "2026-12-26T02:01:42Z",
+  "meteoIl": "2026-12-26T05:02:59Z",
   "terremoti24": {
    "n": 0,
    "max": null
   },
   "calore": null,
-  "generatoIl": "2026-12-26T02:01:42Z"
+  "generatoIl": "2026-12-26T05:02:59Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
