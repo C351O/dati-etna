@@ -61,14 +61,14 @@
  },
  "terremoti": {
   "stato": "ok",
-  "generatoIl": "2026-12-26T13:33:12Z",
+  "generatoIl": "2026-12-26T14:03:26Z",
   "giorni": 30,
   "fonte": {
    "nome": "INGV (servizio FDSN eventi), licenza CC BY 4.0",
    "url": "https://terremoti.ingv.it/"
   },
   "totale": 8,
-  "ultimi7giorni": 4,
+  "ultimi7giorni": 3,
   "ultime24ore": {
    "n": 2,
    "max": 1.4
