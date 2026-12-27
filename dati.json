@@ -156,28 +156,28 @@
   "rilevazioni": []
  },
  "oggi": {
-  "data": "2026-12-27",
+  "data": "2026-12-28",
   "meteo": {
    "tMin": -6,
-   "tMax": 0,
-   "vento": 48,
+   "tMax": -2,
+   "vento": 40,
    "neve": 0.0,
-   "alba": "07:13",
+   "alba": "07:14",
    "tramonto": "16:48",
    "finestra": {
-    "da": "08:00",
-    "a": "11:00",
+    "da": "11:00",
+    "a": "14:00",
     "ore": 3,
-    "livello": 0
+    "livello": 1
    }
   },
-  "meteoIl": "2026-12-27T20:36:12Z",
+  "meteoIl": "2026-12-27T23:00:11Z",
   "terremoti24": {
    "n": 1,
    "max": 2.2
   },
   "calore": null,
-  "generatoIl": "2026-12-27T20:36:12Z"
+  "generatoIl": "2026-12-27T23:00:11Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
@@ -196,32 +196,32 @@
   "data": "2026-10-12",
   "numero": 2,
   "url": "https://www.protezionecivilesicilia.it/tinymce/js/tinymce/source/AVVISO%20ETNAS%20F0%2012%20ottobre%202026%20%20PREALLARME.pdf",
-  "verificato": "2026-12-27",
-  "generatoIl": "2026-12-26T23:00:18Z"
+  "verificato": "2026-12-28",
+  "generatoIl": "2026-12-27T23:00:17Z"
  },
  "storia": {
-  "data": "2026-12-27",
-  "generatoIl": "2026-12-27T00:00:00Z",
+  "data": "2026-12-28",
+  "generatoIl": "2026-12-28T00:00:00Z",
   "testi": {
    "it": [
     "Accadde oggi",
-    "Il ritorno del Nord-Est",
-    "Il 27 dicembre 2025 il più vecchio dei crateri sommitali stupì tutti. Al mattino fontane di 100-150 metri, poi, dalle 15:15, un secondo parossismo con getti di 400-500 metri e una colonna oltre i 10 chilometri. Durò circa 45 minuti. Lo stesso giorno si aprì il piccolo cratere da cui sarebbe partita l'estate 2026."
+    "Il terremoto di Messina",
+    "All'alba del 28 dicembre 1908 un terremoto di magnitudo superiore a 7 distrusse Messina e Reggio Calabria, seguito da uno tsunami. Fu una delle più gravi catastrofi d'Europa. Non fu l'Etna a causarlo, ma i movimenti della crosta sotto lo Stretto. Ricordarlo serve a non abbassare la guardia su come costruiamo."
    ],
    "en": [
     "On this day",
-    "The return of the North-East Crater",
-    "On 27 December 2025 the oldest of the summit craters amazed everyone. In the morning fountains of 100-150 metres, then, from 3:15 pm, a second paroxysm with jets of 400-500 metres and a column over 10 kilometres high. It lasted about 45 minutes. The same day saw the opening of the small crater from which summer 2026 would start."
+    "The Messina earthquake",
+    "At dawn on 28 December 1908 an earthquake of magnitude above 7 destroyed Messina and Reggio Calabria, followed by a tsunami. It was one of Europe's worst disasters. It was not caused by Etna, but by movements of the crust beneath the Strait. Remembering it helps us not to lower our guard on how we build."
    ],
    "de": [
     "Heute vor Jahren",
-    "Die Rückkehr des Nordostkraters",
-    "Am 27. Dezember 2025 überraschte der älteste Gipfelkrater alle. Am Morgen Fontänen von 100-150 Metern, dann ab 15:15 Uhr ein zweiter Paroxysmus mit 400-500 Meter hohen Strahlen und einer Säule von über 10 Kilometern. Er dauerte etwa 45 Minuten. Am selben Tag öffnete sich der kleine Krater, von dem der Sommer 2026 ausgehen sollte."
+    "Das Erdbeben von Messina",
+    "Im Morgengrauen des 28. Dezember 1908 zerstörte ein Erdbeben mit einer Magnitude über 7 Messina und Reggio Calabria, gefolgt von einem Tsunami. Es war eine der schwersten Katastrophen Europas. Ursache war nicht der Ätna, sondern Bewegungen der Kruste unter der Meerenge. Die Erinnerung mahnt, beim Bauen nicht nachlässig zu werden."
    ],
    "es": [
     "Tal día como hoy",
-    "El regreso del Cráter Noreste",
-    "El 27 de diciembre de 2025 el más antiguo de los cráteres cimeros asombró a todos. Por la mañana fuentes de 100-150 metros, luego, desde las 15:15, un segundo paroxismo con chorros de 400-500 metros y una columna de más de 10 kilómetros. Duró unos 45 minutos. Ese mismo día se abrió el pequeño cráter del que partiría el verano de 2026."
+    "El terremoto de Mesina",
+    "Al amanecer del 28 de diciembre de 1908 un terremoto de magnitud superior a 7 destruyó Mesina y Reggio Calabria, seguido de un maremoto. Fue una de las catástrofes más graves de Europa. No lo causó el Etna, sino los movimientos de la corteza bajo el Estrecho. Recordarlo sirve para no bajar la guardia sobre cómo construimos."
    ]
   }
  }
