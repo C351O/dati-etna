@@ -165,19 +165,19 @@
    "alba": "07:14",
    "tramonto": "16:48",
    "finestra": {
-    "da": "08:00",
-    "a": "09:00",
+    "da": "15:00",
+    "a": "16:00",
     "ore": 1,
     "livello": 0
    }
   },
-  "meteoIl": "2026-12-28T05:03:07Z",
+  "meteoIl": "2026-12-28T08:30:51Z",
   "terremoti24": {
    "n": 1,
    "max": 2.2
   },
   "calore": null,
-  "generatoIl": "2026-12-28T05:03:07Z"
+  "generatoIl": "2026-12-28T08:30:51Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
