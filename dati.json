@@ -2,7 +2,7 @@
  "versione": 1,
  "notizia": {
   "origine": "automatico",
-  "generatoIl": "2026-12-28T00:30:59Z",
+  "generatoIl": "2026-12-28T20:36:34Z",
   "titolo": "Comunicato INGV-OE sull’attività dell’Etna",
   "fonte": {
    "nome": "INGV – Osservatorio Etneo",
@@ -146,7 +146,7 @@
   }
  },
  "anomalieCalore": {
-  "generatoIl": "2026-12-28T00:31:01Z",
+  "generatoIl": "2026-12-28T20:36:36Z",
   "giorni": 5,
   "fonte": {
    "nome": "NASA FIRMS, VIIRS S-NPP (dati preliminari in quasi tempo reale)",
@@ -165,19 +165,19 @@
    "alba": "07:14",
    "tramonto": "16:48",
    "finestra": {
-    "da": "14:00",
-    "a": "15:00",
+    "da": "13:00",
+    "a": "14:00",
     "ore": 1,
     "livello": 1
    }
   },
-  "meteoIl": "2026-12-28T17:35:08Z",
+  "meteoIl": "2026-12-28T20:36:39Z",
   "terremoti24": {
    "n": 0,
    "max": null
   },
   "calore": null,
-  "generatoIl": "2026-12-28T17:35:08Z"
+  "generatoIl": "2026-12-28T20:36:39Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
