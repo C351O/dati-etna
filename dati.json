@@ -159,25 +159,25 @@
   "data": "2026-12-28",
   "meteo": {
    "tMin": -6,
-   "tMax": -2,
+   "tMax": -1,
    "vento": 40,
    "neve": 0.0,
    "alba": "07:14",
    "tramonto": "16:48",
    "finestra": {
-    "da": "11:00",
-    "a": "14:00",
-    "ore": 3,
-    "livello": 1
+    "da": "08:00",
+    "a": "09:00",
+    "ore": 1,
+    "livello": 0
    }
   },
-  "meteoIl": "2026-12-27T23:00:11Z",
+  "meteoIl": "2026-12-28T02:01:45Z",
   "terremoti24": {
    "n": 1,
    "max": 2.2
   },
   "calore": null,
-  "generatoIl": "2026-12-27T23:00:11Z"
+  "generatoIl": "2026-12-28T02:01:45Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
