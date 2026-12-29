@@ -166,18 +166,18 @@
    "tramonto": "16:49",
    "finestra": {
     "da": "11:00",
-    "a": "16:00",
-    "ore": 5,
+    "a": "15:00",
+    "ore": 4,
     "livello": 0
    }
   },
-  "meteoIl": "2026-12-29T17:35:06Z",
+  "meteoIl": "2026-12-29T20:36:28Z",
   "terremoti24": {
    "n": 0,
    "max": null
   },
   "calore": null,
-  "generatoIl": "2026-12-29T17:35:06Z"
+  "generatoIl": "2026-12-29T20:36:28Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
