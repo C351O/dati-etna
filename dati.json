@@ -61,7 +61,7 @@
  },
  "terremoti": {
   "stato": "ok",
-  "generatoIl": "2026-12-28T18:05:21Z",
+  "generatoIl": "2026-12-29T14:33:38Z",
   "giorni": 30,
   "fonte": {
    "nome": "INGV (servizio FDSN eventi), licenza CC BY 4.0",
@@ -166,18 +166,18 @@
    "tramonto": "16:49",
    "finestra": {
     "da": "11:00",
-    "a": "15:00",
-    "ore": 4,
+    "a": "16:00",
+    "ore": 5,
     "livello": 0
    }
   },
-  "meteoIl": "2026-12-29T11:32:15Z",
+  "meteoIl": "2026-12-29T14:33:40Z",
   "terremoti24": {
    "n": 0,
    "max": null
   },
   "calore": null,
-  "generatoIl": "2026-12-29T11:32:15Z"
+  "generatoIl": "2026-12-29T14:33:40Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
