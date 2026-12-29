@@ -156,28 +156,28 @@
   "rilevazioni": []
  },
  "oggi": {
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "meteo": {
-   "tMin": -3,
-   "tMax": -1,
-   "vento": 24,
+   "tMin": -1,
+   "tMax": 2,
+   "vento": 28,
    "neve": 0.0,
    "alba": "07:14",
-   "tramonto": "16:49",
+   "tramonto": "16:50",
    "finestra": {
-    "da": "11:00",
-    "a": "15:00",
-    "ore": 4,
+    "da": "08:00",
+    "a": "14:00",
+    "ore": 6,
     "livello": 0
    }
   },
-  "meteoIl": "2026-12-29T20:36:28Z",
+  "meteoIl": "2026-12-29T23:00:10Z",
   "terremoti24": {
    "n": 0,
    "max": null
   },
   "calore": null,
-  "generatoIl": "2026-12-29T20:36:28Z"
+  "generatoIl": "2026-12-29T23:00:10Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
@@ -196,32 +196,32 @@
   "data": "2026-10-12",
   "numero": 2,
   "url": "https://www.protezionecivilesicilia.it/tinymce/js/tinymce/source/AVVISO%20ETNAS%20F0%2012%20ottobre%202026%20%20PREALLARME.pdf",
-  "verificato": "2026-12-29",
-  "generatoIl": "2026-12-28T23:00:17Z"
+  "verificato": "2026-12-30",
+  "generatoIl": "2026-12-29T23:00:16Z"
  },
  "storia": {
-  "data": "2026-12-29",
-  "generatoIl": "2026-12-29T00:00:00Z",
+  "data": "2026-12-30",
+  "generatoIl": "2026-12-30T00:00:00Z",
   "testi": {
    "it": [
-    "Il cielo dell'Etna",
-    "L'Etna si vede da lontano",
-    "Nelle giornate fredde e limpide di fine anno l'Etna si vede da mezza Sicilia: dalla costa di Siracusa, dalle colline di Enna, dalla Calabria, a volte perfino da più lontano. Se sei in viaggio, cercala all'orizzonte. Prova a fotografarla sempre dallo stesso punto, una volta al mese: avrai il racconto di un anno."
+    "Natura",
+    "Le tracce sulla neve",
+    "Dopo una nevicata il bosco diventa un diario. La volpe lascia impronte quasi in fila, la lepre appoggia le lunghe zampe posteriori davanti a quelle anteriori. Ghiri e ricci invece non ne lasciano: d'inverno dormono. Fotografale con un oggetto accanto per capire la misura. A casa, con una guida, scoprirai chi è passato."
    ],
    "en": [
-    "Etna's sky",
-    "Etna seen from afar",
-    "On the cold, clear days at the end of the year Etna can be seen from half of Sicily: from the coast of Syracuse, from the hills of Enna, from Calabria, sometimes from even further away. If you are travelling, look for it on the horizon. Try photographing it from the same spot once a month: you will have the story of a year."
+    "Nature",
+    "Tracks in the snow",
+    "After a snowfall the woods become a diary. The fox leaves prints almost in a line; the hare sets its long hind feet ahead of the front ones. Dormice and hedgehogs leave none: they sleep in winter. Photograph the tracks with an object beside them for scale. At home, with a guide book, you will discover who passed by."
    ],
    "de": [
-    "Der Himmel über dem Ätna",
-    "Der Ätna aus der Ferne",
-    "An den kalten, klaren Tagen zum Jahresende sieht man den Ätna von halb Sizilien aus: von der Küste bei Syrakus, den Hügeln von Enna, aus Kalabrien, manchmal von noch weiter weg. Such ihn unterwegs am Horizont. Fotografiere ihn einmal im Monat vom selben Punkt: So entsteht die Geschichte eines Jahres."
+    "Natur",
+    "Spuren im Schnee",
+    "Nach Schneefall wird der Wald zum Tagebuch. Der Fuchs hinterlässt Abdrücke fast in einer Linie, der Hase setzt die langen Hinterläufe vor die Vorderläufe. Siebenschläfer und Igel hinterlassen keine: Im Winter schlafen sie. Fotografiere die Spuren mit einem Gegenstand als Maßstab. Zu Hause findest du mit einem Buch heraus, wer da war."
    ],
    "es": [
-    "El cielo del Etna",
-    "El Etna visto de lejos",
-    "En los días fríos y claros de fin de año el Etna se ve desde media Sicilia: desde la costa de Siracusa, desde las colinas de Enna, desde Calabria, a veces desde aún más lejos. Si viajas, búscalo en el horizonte. Prueba a fotografiarlo desde el mismo punto una vez al mes: tendrás la historia de un año."
+    "Naturaleza",
+    "Huellas en la nieve",
+    "Tras una nevada el bosque se convierte en un diario. El zorro deja huellas casi en línea; la liebre pone las largas patas traseras por delante de las delanteras. Lirones y erizos no dejan ninguna: en invierno duermen. Fotografía las huellas con un objeto al lado como medida. En casa, con un libro, descubrirás quién pasó."
    ]
   }
  }
