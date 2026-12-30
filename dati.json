@@ -156,28 +156,23 @@
   "rilevazioni": []
  },
  "oggi": {
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "meteo": {
    "tMin": -1,
    "tMax": 3,
-   "vento": 29,
+   "vento": 51,
    "neve": 0.0,
    "alba": "07:14",
    "tramonto": "16:50",
-   "finestra": {
-    "da": "08:00",
-    "a": "16:00",
-    "ore": 8,
-    "livello": 0
-   }
+   "finestra": null
   },
-  "meteoIl": "2026-12-30T20:36:34Z",
+  "meteoIl": "2026-12-30T23:00:10Z",
   "terremoti24": {
    "n": 0,
    "max": null
   },
   "calore": null,
-  "generatoIl": "2026-12-30T20:36:34Z"
+  "generatoIl": "2026-12-30T23:00:10Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
@@ -196,32 +191,32 @@
   "data": "2026-10-12",
   "numero": 2,
   "url": "https://www.protezionecivilesicilia.it/tinymce/js/tinymce/source/AVVISO%20ETNAS%20F0%2012%20ottobre%202026%20%20PREALLARME.pdf",
-  "verificato": "2026-12-30",
-  "generatoIl": "2026-12-29T23:00:16Z"
+  "verificato": "2026-12-31",
+  "generatoIl": "2026-12-30T23:00:16Z"
  },
  "storia": {
-  "data": "2026-12-30",
-  "generatoIl": "2026-12-30T00:00:00Z",
+  "data": "2026-12-31",
+  "generatoIl": "2026-12-31T00:00:00Z",
   "testi": {
    "it": [
-    "Natura",
-    "Le tracce sulla neve",
-    "Dopo una nevicata il bosco diventa un diario. La volpe lascia impronte quasi in fila, la lepre appoggia le lunghe zampe posteriori davanti a quelle anteriori. Ghiri e ricci invece non ne lasciano: d'inverno dormono. Fotografale con un oggetto accanto per capire la misura. A casa, con una guida, scoprirai chi è passato."
+    "Tradizioni",
+    "Un anno con la Muntagna",
+    "Finisce un altro anno ai piedi dell'Etna. Forse ha fatto rumore, forse è rimasta quieta: in ogni caso domani sarà di nuovo lì. Grazie a chi ci legge ogni giorno, sul sito e su Telegram. Stasera, se fa sereno, dalle uno sguardo prima della mezzanotte. Buon anno da GP Etna Live."
    ],
    "en": [
-    "Nature",
-    "Tracks in the snow",
-    "After a snowfall the woods become a diary. The fox leaves prints almost in a line; the hare sets its long hind feet ahead of the front ones. Dormice and hedgehogs leave none: they sleep in winter. Photograph the tracks with an object beside them for scale. At home, with a guide book, you will discover who passed by."
+    "Traditions",
+    "A year with the Mountain",
+    "Another year ends at the foot of Etna. Perhaps it made noise, perhaps it stayed quiet: either way, tomorrow it will be there again. Thank you to everyone who reads us each day, on the site and on Telegram. Tonight, if the sky is clear, give it a glance before midnight. Happy New Year from GP Etna Live."
    ],
    "de": [
-    "Natur",
-    "Spuren im Schnee",
-    "Nach Schneefall wird der Wald zum Tagebuch. Der Fuchs hinterlässt Abdrücke fast in einer Linie, der Hase setzt die langen Hinterläufe vor die Vorderläufe. Siebenschläfer und Igel hinterlassen keine: Im Winter schlafen sie. Fotografiere die Spuren mit einem Gegenstand als Maßstab. Zu Hause findest du mit einem Buch heraus, wer da war."
+    "Bräuche",
+    "Ein Jahr mit dem Berg",
+    "Wieder endet ein Jahr am Fuß des Ätna. Vielleicht hat er gelärmt, vielleicht blieb er ruhig: Morgen ist er jedenfalls wieder da. Danke an alle, die uns jeden Tag lesen, auf der Website und auf Telegram. Wirf ihm heute Abend bei klarem Himmel vor Mitternacht einen Blick zu. Ein gutes neues Jahr von GP Etna Live."
    ],
    "es": [
-    "Naturaleza",
-    "Huellas en la nieve",
-    "Tras una nevada el bosque se convierte en un diario. El zorro deja huellas casi en línea; la liebre pone las largas patas traseras por delante de las delanteras. Lirones y erizos no dejan ninguna: en invierno duermen. Fotografía las huellas con un objeto al lado como medida. En casa, con un libro, descubrirás quién pasó."
+    "Tradiciones",
+    "Un año con la Montaña",
+    "Termina otro año a los pies del Etna. Quizá haya hecho ruido, quizá haya estado tranquilo: en cualquier caso, mañana seguirá ahí. Gracias a quien nos lee cada día, en el sitio y en Telegram. Esta noche, si el cielo está despejado, échale un vistazo antes de medianoche. Feliz año nuevo de parte de GP Etna Live."
    ]
   }
  }
