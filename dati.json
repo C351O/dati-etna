@@ -159,7 +159,7 @@
   "data": "2026-12-30",
   "meteo": {
    "tMin": -1,
-   "tMax": 2,
+   "tMax": 3,
    "vento": 29,
    "neve": 0.0,
    "alba": "07:14",
@@ -171,13 +171,13 @@
     "livello": 0
    }
   },
-  "meteoIl": "2026-12-30T17:35:09Z",
+  "meteoIl": "2026-12-30T20:36:34Z",
   "terremoti24": {
    "n": 0,
    "max": null
   },
   "calore": null,
-  "generatoIl": "2026-12-30T17:35:09Z"
+  "generatoIl": "2026-12-30T20:36:34Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
