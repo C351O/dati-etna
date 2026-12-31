@@ -160,19 +160,24 @@
   "meteo": {
    "tMin": -1,
    "tMax": 4,
-   "vento": 52,
+   "vento": 53,
    "neve": 0.0,
    "alba": "07:14",
    "tramonto": "16:50",
-   "finestra": null
+   "finestra": {
+    "da": "08:00",
+    "a": "09:00",
+    "ore": 1,
+    "livello": 1
+   }
   },
-  "meteoIl": "2026-12-31T11:32:19Z",
+  "meteoIl": "2026-12-31T14:33:38Z",
   "terremoti24": {
    "n": 0,
    "max": null
   },
   "calore": null,
-  "generatoIl": "2026-12-31T11:32:19Z"
+  "generatoIl": "2026-12-31T14:33:38Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
