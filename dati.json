@@ -158,9 +158,9 @@
  "oggi": {
   "data": "2027-01-01",
   "meteo": {
-   "tMin": -5,
+   "tMin": -6,
    "tMax": -1,
-   "vento": 56,
+   "vento": 55,
    "neve": 0.0,
    "alba": "07:15",
    "tramonto": "16:51",
@@ -171,13 +171,13 @@
     "livello": 1
    }
   },
-  "meteoIl": "2027-01-01T08:30:56Z",
+  "meteoIl": "2027-01-01T11:32:18Z",
   "terremoti24": {
    "n": 0,
    "max": null
   },
   "calore": null,
-  "generatoIl": "2027-01-01T08:30:56Z"
+  "generatoIl": "2027-01-01T11:32:18Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
