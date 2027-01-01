@@ -156,28 +156,28 @@
   "rilevazioni": []
  },
  "oggi": {
-  "data": "2027-01-01",
+  "data": "2027-01-02",
   "meteo": {
-   "tMin": -5,
+   "tMin": -4,
    "tMax": -1,
-   "vento": 55,
+   "vento": 83,
    "neve": 0.0,
    "alba": "07:15",
-   "tramonto": "16:51",
+   "tramonto": "16:52",
    "finestra": {
-    "da": "12:00",
-    "a": "16:00",
-    "ore": 4,
+    "da": "08:00",
+    "a": "10:00",
+    "ore": 2,
     "livello": 1
    }
   },
-  "meteoIl": "2027-01-01T20:36:24Z",
+  "meteoIl": "2027-01-01T23:00:10Z",
   "terremoti24": {
    "n": 0,
    "max": null
   },
   "calore": null,
-  "generatoIl": "2027-01-01T20:36:24Z"
+  "generatoIl": "2027-01-01T23:00:10Z"
  },
  "webcam": {
   "generatoIl": "2026-12-23T22:02:27Z",
@@ -196,32 +196,32 @@
   "data": "2026-10-12",
   "numero": 2,
   "url": "https://www.protezionecivilesicilia.it/tinymce/js/tinymce/source/AVVISO%20ETNAS%20F0%2012%20ottobre%202026%20%20PREALLARME.pdf",
-  "verificato": "2027-01-01",
-  "generatoIl": "2026-12-31T23:00:16Z"
+  "verificato": "2027-01-02",
+  "generatoIl": "2027-01-01T23:00:16Z"
  },
  "storia": {
-  "data": "2027-01-01",
-  "generatoIl": "2027-01-01T00:00:00Z",
+  "data": "2027-01-02",
+  "generatoIl": "2027-01-02T00:00:00Z",
   "testi": {
    "it": [
-    "Accadde oggi",
-    "Capodanno con la lava",
-    "Il 1° gennaio 2026 l'Etna ha salutato il nuovo anno con una colata di lava: una bocca si aprì a 2.100 metri, all'interno della Valle del Bove. Il fronte più avanzato percorse circa 3,4 chilometri e si fermò a quota 1.360, a monte di Rocca Capra. Per i vulcanologi dell'INGV fu un Capodanno di lavoro, tra rilievi a piedi e voli di drone."
+    "Il vulcano",
+    "Quanto è alta l'Etna?",
+    "La risposta cambia nel tempo. Nel 1900 la cima misurava 3.274 metri, nel 1950 era a 3.326 e nel 1981 toccò i 3.350. Dopo i parossismi dell'estate 2024 l'INGV ha misurato 3.403 metri. Ogni eruzione può aggiungere materiale e ogni crollo può toglierne: per questo su libri e cartelli si leggono quote diverse, e spesso erano tutte giuste al loro tempo."
    ],
    "en": [
-    "On this day",
-    "New Year with lava",
-    "On 1 January 2026 Etna greeted the new year with a lava flow: a vent opened at 2,100 metres inside the Valle del Bove. The most advanced front travelled about 3.4 kilometres and stopped at 1,360 metres, just above Rocca Capra. For INGV's volcanologists it was a working New Year, with surveys on foot and drone flights."
+    "The volcano",
+    "How tall is Etna?",
+    "The answer changes over time. In 1900 the summit stood at 3,274 metres, in 1950 at 3,326, and in 1981 it reached 3,350. After the paroxysms of summer 2024, INGV measured 3,403 metres. Every eruption can add material and every collapse can take some away: that is why books and signs give different heights, and often they were all right in their day."
    ],
    "de": [
-    "Heute vor Jahren",
-    "Neujahr mit Lava",
-    "Am 1. Januar 2026 begrüßte der Ätna das neue Jahr mit einem Lavastrom: Im Valle del Bove öffnete sich auf 2.100 Metern ein Schlot. Die vorderste Front legte rund 3,4 Kilometer zurück und kam auf 1.360 Metern zum Stehen, knapp oberhalb der Rocca Capra. Für die Vulkanologen des INGV war es ein Arbeitstag, mit Messungen zu Fuß und Drohnenflügen."
+    "Der Vulkan",
+    "Wie hoch ist der Ätna?",
+    "Die Antwort ändert sich mit der Zeit. 1900 lag der Gipfel auf 3.274 Metern, 1950 auf 3.326, und 1981 erreichte er 3.350. Nach den Paroxysmen im Sommer 2024 maß das INGV 3.403 Meter. Jeder Ausbruch kann Material hinzufügen, jeder Einsturz welches wegnehmen: Deshalb nennen Bücher und Schilder verschiedene Höhen, und oft stimmten sie zu ihrer Zeit alle."
    ],
    "es": [
-    "Tal día como hoy",
-    "Año Nuevo con lava",
-    "El 1 de enero de 2026 el Etna recibió el año con una colada: se había abierto una boca a 2.100 metros, dentro del Valle del Bove. El frente más avanzado recorrió unos 3,4 kilómetros y se detuvo a 1.360 metros, justo encima de Rocca Capra. Para los vulcanólogos del INGV fue un Año Nuevo de trabajo, con mediciones a pie y vuelos de dron."
+    "El volcán",
+    "¿Cuánto mide el Etna?",
+    "La respuesta cambia con el tiempo. En 1900 la cima estaba a 3.274 metros, en 1950 a 3.326, y en 1981 llegó a 3.350. Tras los paroxismos del verano de 2024 el INGV midió 3.403 metros. Cada erupción puede añadir material y cada derrumbe quitarlo: por eso libros y carteles dan alturas distintas, y a menudo todas eran correctas en su momento."
    ]
   }
  }
