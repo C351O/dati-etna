@@ -61,14 +61,14 @@
  },
  "terremoti": {
   "stato": "ok",
-  "generatoIl": "2027-01-02T00:00:45Z",
+  "generatoIl": "2027-01-02T11:01:56Z",
   "giorni": 30,
   "fonte": {
    "nome": "INGV (servizio FDSN eventi), licenza CC BY 4.0",
    "url": "https://terremoti.ingv.it/"
   },
   "totale": 9,
-  "ultimi7giorni": 3,
+  "ultimi7giorni": 2,
   "ultime24ore": {
    "n": 0,
    "max": null
