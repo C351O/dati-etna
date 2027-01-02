@@ -2,7 +2,7 @@
  "versione": 1,
  "notizia": {
   "origine": "automatico",
-  "generatoIl": "2027-01-01T06:03:30Z",
+  "generatoIl": "2027-01-02T02:31:53Z",
   "titolo": "Comunicato INGV-OE sull’attività dell’Etna",
   "fonte": {
    "nome": "INGV – Osservatorio Etneo",
@@ -146,7 +146,7 @@
   }
  },
  "anomalieCalore": {
-  "generatoIl": "2027-01-01T06:03:32Z",
+  "generatoIl": "2027-01-02T02:31:55Z",
   "giorni": 5,
   "fonte": {
    "nome": "NASA FIRMS, VIIRS S-NPP (dati preliminari in quasi tempo reale)",
